@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "zenith",
+  "version": "${version}",
+  "name": "Zenith Client",
+  "description": "Zenith Client 2.0 - neon themed Fabric client UI and module framework.",
+  "authors": [
+    "Zenith"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.zenith.client.ZenithClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
